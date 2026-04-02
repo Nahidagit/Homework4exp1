@@ -1,0 +1,17 @@
+# 编译生成的文件
+build/
+devel/
+*.pyc
+*.pyo
+
+# IDE相关
+.vscode/
+.idea/
+*.swp
+
+# ROS日志
+ros_logs/
+*.bag
+
+# 其他
+.DS_Store
